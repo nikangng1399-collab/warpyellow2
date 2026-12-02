@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "warpyellow",
+  "version": "${version}",
+  "name": "Golden Warp",
+  "description": "Press a key to blink to wherever you're looking, wrapped in a storm of golden light, flashes and particles.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.warpyellow.WarpYellow"],
+    "client": ["com.example.warpyellow.WarpYellowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
